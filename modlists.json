@@ -16,7 +16,7 @@
     "image_contains_title": true,
     "force_down": false,
     "links": {
-      "image": "https://raw.githubusercontent.com/Kekistann/WanderersWay/refs/heads/main/Resources/ww_title1.webp",
+      "image": "https://raw.githubusercontent.com/Kekistann/WanderersWay/main/Resources/ww_title1.webp",
       "readme": "https://github.com/Kekistann/WanderersWay/blob/main/README.md",
       "download": "https://authored-files.wabbajack.org/WanderersWay.wabbajack_40d7e763-9eaf-42b1-858e-a9413fefdaa8",
       "machineURL": "WanderersWay",
