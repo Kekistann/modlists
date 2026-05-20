@@ -1,26 +1,36 @@
 [
   {
-    "title": "Wanderer's Way",
-    "description": "Wanderer's Way can be described as Skyrim with a fresh coat of paint, featuring over 1700 mods that have been curated and hand patched to work together. My intentions are to make sure that you, the player, can return to Tamriel and have it feel familiar. I’ve done my best not to stray far from the vibe that Bethesda gave us in 2011. Keeping this in mind, many of us crave that first love of being lost in exploration. Whether you’ve played 2000 hours of Skyrim or 20, Wanderer’s Way should feel like a familiar, fresh, dynamic world with its overhauled visuals and player driven, ever-changing environments.",
+    "title": "Wanderer\u0027s Way",
+    "description": "Wanderer\u0027s Way can be described as Skyrim with a fresh coat of paint, featuring over 1700 mods that have been curated and hand patched to work together. My intentions are to make sure that you, the player, can return to Tamriel and have it feel familiar. I\u2019ve done my best not to stray far from the vibe that Bethesda gave us in 2011. Keeping this in mind, many of us crave that first love of being lost in exploration. Whether you\u2019ve played 2000 hours of Skyrim or 20, Wanderer\u2019s Way should feel like a familiar, fresh, dynamic world with its overhauled visuals and player driven, ever-changing environments.",
     "author": "Kekistan",
     "maintainers": [
       "github/Kekistann"
     ],
     "game": "skyrimspecialedition",
+    "official": false,
     "tags": [
       "Steam",
-      "Vanilla+",
+      "Vanilla\u002B",
       "DLC Required"
     ],
     "nsfw": false,
+    "utility_list": false,
     "image_contains_title": true,
+    "DisplayVersionOnlyInInstallerView": false,
     "force_down": false,
     "links": {
       "image": "https://raw.githubusercontent.com/Kekistann/WanderersWay/main/Resources/ww_title1.webp",
       "readme": "https://github.com/Kekistann/WanderersWay/blob/main/README.md",
       "download": "https://authored-files.wabbajack.org/WanderersWay.wabbajack_40d7e763-9eaf-42b1-858e-a9413fefdaa8",
       "machineURL": "WanderersWay",
-      "discordURL": "https://discord.com/invite/FRstyFJAFn"
+      "discordURL": "https://discord.com/invite/FRstyFJAFn",
+      "websiteURL": "",
+      "nexusCollection": {
+        "collectionId": "451464",
+        "slug": "my3ob4",
+        "domainName": "skyrimspecialedition",
+        "lastRevisionNumber": 1
+      }
     },
     "download_metadata": {
       "Hash": "5xlswSorbs8=",
@@ -28,8 +38,12 @@
       "NumberOfArchives": 1910,
       "SizeOfArchives": 131554560402,
       "NumberOfInstalledFiles": 182562,
-      "SizeOfInstalledFiles": 160289928784
+      "SizeOfInstalledFiles": 160289928784,
+      "TotalSize": 291844489186
     },
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "dateCreated": "1970-01-01T00:00:00Z",
+    "dateUpdated": "0001-01-01T00:00:00",
+    "repositoryName": ""
   }
 ]
