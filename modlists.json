@@ -21,7 +21,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Kekistann/WanderersWay/main/Resources/ww_title1.webp",
       "readme": "https://github.com/Kekistann/WanderersWay/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/WanderersWay.wabbajack_640d06f6-a87d-4ca0-b82e-bc97498335e8",
+      "download": "https://authored-files.wabbajack.org/WanderersWay.wabbajack_2421d8e1-6482-462b-8d1c-a549c5f0bf02",
       "machineURL": "WanderersWay",
       "discordURL": "https://discord.com/invite/FRstyFJAFn",
       "websiteURL": "",
@@ -33,17 +33,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "XjejpYd/pXM=",
-      "Size": 1433044821,
-      "NumberOfArchives": 1912,
-      "SizeOfArchives": 131513055456,
-      "NumberOfInstalledFiles": 182840,
-      "SizeOfInstalledFiles": 160590341784,
-      "TotalSize": 292103397240
+      "Hash": "ZPgKkxSBYVY=",
+      "Size": 1432154649,
+      "NumberOfArchives": 1909,
+      "SizeOfArchives": 107005784612,
+      "NumberOfInstalledFiles": 184411,
+      "SizeOfInstalledFiles": 161797564973,
+      "TotalSize": 268803349585
     },
-    "version": "1.0.1",
+    "version": "2.0.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-05-20T07:14:17.3301071Z",
+    "dateUpdated": "2026-06-02T07:40:50.6559176Z",
     "repositoryName": ""
   }
 ]
